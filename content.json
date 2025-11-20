@@ -1,0 +1,75 @@
+{
+  "modules": {
+    "soil": {
+      "title": "Soil Conservation",
+      "lessons": [
+        {
+          "id": "soil-lesson-1",
+          "title": "Lesson 1: Understanding Soil Erosion",
+          "content": "<p>Soil erosion is the loss of our fertile topsoil, usually due to heavy rain or wind. In Mt. Elgon, this leads to landslides and poor harvests.</p><div class=\"tip\"><h3>Key Technique: Contour Farming</h3><p>Plow and plant across the slope, not up and down. This creates small earthen dams that catch water and soil runoff before it washes away.</p></div>",
+          "next_button_text": "Next Lesson: Terracing and Barriers",
+          "next_lesson_id": "soil-lesson-2"
+        },
+        {
+          "id": "soil-lesson-2",
+          "title": "Lesson 2: Terracing and Barriers",
+          "content": "<p>Build **bench terraces** on very steep slopes to create flat steps for planting. Use **grass strips** (e.g., Vetiver grass) planted tightly along contours as a natural, strong barrier to slow water.</p>",
+          "next_button_text": "Go to Next Module: Sustainable Agriculture",
+          "next_lesson_id": "sustainable-lesson-1"
+        }
+      ]
+    },
+    "sustainable": {
+      "title": "Sustainable Agriculture",
+      "lessons": [
+        {
+          "id": "sustainable-lesson-1",
+          "title": "Lesson 1: Smart Crop Management",
+          "content": "<p>A healthy farm uses different crops to keep the soil strong. This includes **Crop Rotation** and using **Cover Crops**.</p><div class=\"tip\"><h3>Action Plan: 3-Year Crop Rotation</h3><p>Alternate nutrient-demanding crops (like Maize) with legumes (like Beans) that naturally put nitrogen back into the soil.</p><ol><li>Year 1: **Maize** (High demand crop)</li><li>Year 2: **Beans/Peas** (Legumes, nitrogen-fixing)</li><li>Year 3: **Sorghum/Millet** (Different root structure to break up soil)</li></ol></div>",
+          "next_button_text": "Next Lesson: Natural Pest Control",
+          "next_lesson_id": "sustainable-lesson-2"
+        },
+        {
+          "id": "sustainable-lesson-2",
+          "title": "Lesson 2: Natural Pest and Disease Control",
+          "content": "<p>You don't need expensive chemicals to fight pests! **Integrated Pest Management (IPM)** means using natural methods first. We can use companion planting and simple, homemade sprays.</p><div class=\"tip\"><h3>Companion Planting: Natural Protection</h3><p>Planting specific herbs or flowers near your crops can confuse or repel pests.</p><ul><li>**Marigolds:** Plant these near vegetables to repel nematodes (tiny worms) and other insects.</li><li>**Garlic/Onions:** Plant rows of these between crops to confuse insects with their strong smell.</li></ul></div><h3>Organic Spray Recipes</h3><div class=\"recipe\"><h4>Recipe 1: Hot Pepper (Chili) and Garlic Spray</h4><p>This spray repels many chewing and sucking insects like aphids, caterpillars, and whiteflies.</p><ul><li>**Ingredients:** 5-10 hot chili peppers, 1 head of garlic, 1 tablespoon of bar soap (liquid or grated).</li><li>**Instructions:** Crush chili and garlic. Mix with 1 liter of water. Let it steep for 24 hours. Strain the mixture and add the soap (soap helps the spray stick to the leaves).</li><li>**Use:** Spray the affected plants every 3-5 days, making sure to hit the underside of the leaves.</li></ul></div><div class=\"recipe\"><h4>Recipe 2: Wood Ash Dust (For Mites and Beetles)</h4><p>Wood ash is effective against certain mites and small beetles, and can deter slugs.</p><ul><li>**Ingredients:** Fine wood ash (from a clean fire, not coal).</li><li>**Use:** When the morning dew is still on the leaves, lightly dust the plants and the soil around them. **Caution:** Do not use too much, as it can change the soil pH over time.</li></ul></div>",
+          "next_button_text": "Next Lesson: Agroforestry and Biodiversity",
+          "next_lesson_id": "sustainable-lesson-3"
+        },
+        {
+          "id": "sustainable-lesson-3",
+          "title": "Lesson 3: Agroforestry and Biodiversity",
+          "content": "<p>Agroforestry is the practice of integrating trees and shrubs into crop and livestock farming systems. This practice is essential for stabilizing steep slopes in Mt. Elgon, improving soil quality, and ensuring a diverse source of income.</p><h3>1. Why Plant Trees in Your Farm?</h3><ul><li>**Soil Protection:** Tree roots hold the soil on steep slopes, preventing landslides and erosion.</li><li>**Fertilizer:** Certain trees (like *Calliandra*) are legumes, meaning they fix nitrogen from the air into the soil.</li><li>**Fodder and Fuel:** They provide high-quality feed for livestock and sustainable firewood.</li></ul><h3>2. Recommended Agroforestry Species</h3><p>Choose species that grow well in the Mt. Elgon altitude and climate:</p><div class=\"tip\"><h4>Top Multi-Purpose Trees for Mt. Elgon</h4><ol><li>***Grevillea robusta*** **(Silky Oak):** Excellent for timber and light shade for coffee.</li><li>***Calliandra calothyrsus*** **(Calliandra):** Used as high-protein fodder and for fixing nitrogen in the soil.</li></ol></div>",
+          "next_button_text": "Go to Next Module: Wildlife-Friendly Farming",
+          "next_lesson_id": "wildlife-lesson-1"
+        }
+      ]
+    },
+    "wildlife": {
+      "title": "Wildlife-Friendly Farming",
+      "lessons": [
+        {
+          "id": "wildlife-lesson-1",
+          "title": "Lesson 1: Minimizing Crop Raiding (Deterrents)",
+          "content": "<p>Minimizing conflict with wildlife protects both your crops and the animals. Focus on non-lethal deterrents.</p><div class=\"tip\"><h3>Key Strategy: Chili-Soaked Fences</h3><p>Elephants, baboons, and monkeys hate the smell and taste of chili. Build a simple fence using old sacks soaked in a mixture of ground chili and engine oil.</p><ul><li>**Procedure:** Mix ground chili with used oil and apply to a rope or twine. String the rope around the field perimeter at 1 meter and 2 meters high.</li><li>**Effectiveness:** Effective against elephants and ground-level pests. Must be reapplied regularly.</li></ul></div>",
+          "next_button_text": "Next Lesson: Water Source Protection",
+          "next_lesson_id": "wildlife-lesson-2"
+        },
+        {
+          "id": "wildlife-lesson-2",
+          "title": "Lesson 2: Water Source Protection",
+          "content": "<p>Protecting **Riparian Zones** (areas immediately next to rivers and streams) is critical. These zones filter water, stabilize banks, and provide essential habitat.</p><ul><li>**Action:** Avoid cultivation and livestock grazing within 5-10 meters of a water source.</li><li>**Plant:** Plant native grasses and trees (like bamboo) in these zones to reinforce the banks and reduce erosion, which keeps your water supply clean.</li></ul>",
+          "next_button_text": "Next Lesson: Living in Harmony",
+          "next_lesson_id": "wildlife-lesson-3"
+        },
+        {
+          "id": "wildlife-lesson-3",
+          "title": "Lesson 3: Living in Harmony",
+          "content": "<p>Coordinating with your neighbors and wildlife authorities is the safest way to manage problem animals.</p><h3>Community Hedges and Barriers</h3><p>Instead of barbed wire fences (which can harm small animals), plant dense, thorny **boundary hedges** (e.g., local acacia species). These provide a clear barrier that is strong, safe, and requires little maintenance.</p><div class=\"tip\"><h4>Emergency Contact Information</h4><p>If a large animal (like an elephant) is posing an immediate danger to life or property, contact your local **Kenya Wildlife Service (KWS)** or **Uganda Wildlife Authority (UWA)** office immediately. Do not attempt to drive the animal away alone.</p>[List of local KWS/UWA contact numbers would be added here]</div>",
+          "next_button_text": "You have completed all modules!",
+          "next_lesson_id": "finish"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,328 @@
+/* --- 1. Global Reset and Typography --- */
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f4f7; /* Light background for easy reading */
+  color: #333;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #004d40; /* Dark Teal - primary color */
+  font-weight: bold;
+}
+
+/* --- 2. Header and Navigation --- */
+header {
+  background-color: #008000; /* Medium Green */
+  color: white;
+  padding: 1.5em 0;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header p {
+  margin: 0.5em 0 0;
+  font-size: 1.1em;
+}
+
+#module-nav {
+  background-color: #e0f2f1; /* Very light teal */
+  border: 1px solid #b2dfdb;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+#module-nav h2 {
+  margin-top: 0;
+  font-size: 1.3em;
+}
+
+#module-nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#module-nav li a {
+  display: block;
+  background-color: #004d40;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+  font-size: 0.9em;
+}
+
+#module-nav li a:hover,
+#module-nav li a.active-module {
+  background-color: #00251a;
+}
+
+/* --- 3. Lesson Content Styling --- */
+.lesson-module {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+.lesson-module h2 {
+  border-bottom: 2px solid #b2dfdb;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+.tip {
+  background-color: #fffde7;
+  border-left: 5px solid #ffb300;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.tip h3,
+.recipe h4 {
+  color: #6d4c41;
+  margin-top: 0;
+}
+
+.recipe {
+  border: 1px dashed #bdbdbd;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 4px;
+}
+
+/* Images in lessons */
+.image-container {
+  text-align: center;
+  margin: 20px 0;
+  background-color: #fcfcfc;
+  border: 1px solid #eee;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.image-container p {
+  font-size: 0.9em;
+  color: #666;
+  margin-top: 10px;
+}
+
+/* Action Button */
+button {
+  background-color: #43a047;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 1em;
+  transition: background-color 0.3s;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button:hover {
+  background-color: #2e7d32;
+}
+
+/* --- 4. Chatbot Styling --- */
+#chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+#chatbot-toggle {
+  width: auto;
+  padding: 12px 20px;
+  border-radius: 50px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+}
+
+#chatbot-window {
+  width: 300px;
+  height: 400px;
+  background-color: #f7f9f9;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+#chat-history {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  padding-right: 5px;
+}
+
+#chatbot-window input {
+  padding: 8px;
+  margin-right: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: calc(100% - 60px);
+}
+
+#chatbot-window button {
+  display: inline-block;
+  width: 50px;
+  padding: 8px;
+  margin-top: 0;
+  font-size: 0.8em;
+}
+
+.user-message {
+  text-align: right;
+  background-color: #b2dfdb;
+  padding: 5px 10px;
+  border-radius: 15px 15px 0 15px;
+  margin: 5px 0 5px auto;
+  max-width: 80%;
+  color: #004d40;
+}
+
+.bot-message {
+  text-align: left;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 5px 10px;
+  border-radius: 15px 15px 15px 0;
+  margin: 5px auto 5px 0;
+  max-width: 80%;
+}
+
+/* --- 5. Dashboard Styling --- */
+#data-dashboard {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 20px;
+  background-color: #f7fcfb;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.data-card {
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+}
+
+.data-card h3 {
+  font-size: 1.1em;
+  margin-top: 0;
+  color: #004d40;
+}
+
+.data-card.low {
+  background-color: #e8f5e9;
+  border-color: #4caf50;
+}
+
+.data-card.moderate {
+  background-color: #fffde7;
+  border-color: #ffb300;
+}
+
+.data-card.high {
+  background-color: #ffebee;
+  border-color: #e57373;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(229, 115, 115, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(229, 115, 115, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(229, 115, 115, 0);
+  }
+}
+
+#price-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  font-size: 0.9em;
+}
+
+#price-list li {
+  margin-bottom: 5px;
+  border-bottom: 1px dotted #eee;
+}
+
+/* --- 6. Mobile Responsiveness --- */
+@media (max-width: 650px) {
+  #module-nav ul {
+    flex-direction: column;
+  }
+
+  #module-nav li a {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #chatbot-container {
+    right: 10px;
+    bottom: 10px;
+  }
+
+  #chatbot-window {
+    width: 90vw;
+    max-width: 350px;
+    height: 350px;
+    position: fixed;
+    right: 5vw;
+    bottom: 60px;
+  }
+}

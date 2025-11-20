@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mt. Elgon Farmer E-Learning Platform</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header>
+        <h1>⛰️ Mt. Elgon Farmer Knowledge Base</h1>
+        <p>Your guide to Soil Conservation and Sustainable Farming.</p>
+    </header>
+    
+    <main>
+        <section id="data-dashboard">
+            <h2>📊 Real-Time Farmer Dashboard</h2>
+            <div class="dashboard-grid">
+                <div id="weather-card" class="data-card">
+                    <h3>Local Weather Forecast</h3>
+                    <p id="weather-temp">Loading...</p>
+                    <p id="weather-desc">...</p>
+                    <p id="weather-location">Location: Mt. Elgon Area</p>
+                </div>
+                
+                <div id="prices-card" class="data-card">
+                    <h3>Key Crop Prices (KES/Kg)</h3>
+                    <ul id="price-list">
+                        <li>Maize: Loading...</li>
+                        <li>Beans: Loading...</li>
+                    </ul>
+                </div>
+
+                <div id="alerts-card" class="data-card">
+                    <h3>Pest & Disease Risk</h3>
+                    <p id="alert-status">Loading...</p>
+                    <p id="alert-detail"></p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+        
+        <nav id="module-nav">
+            <h2>E-Learning Modules</h2>
+            <ul>
+                <li><a href="#" onclick="loadModule('soil')">1. Soil Conservation</a></li>
+                <li><a href="#" onclick="loadModule('sustainable')">2. Sustainable Agriculture</a></li>
+                <li><a href="#" onclick="loadModule('wildlife')">3. Wildlife-Friendly Farming</a></li>
+            </ul>
+        </nav>
+        
+        <hr>
+
+        <div id="lesson-content">
+            <section id="lesson-module-template" class="lesson-module" style="display: block;">
+                <h2>Welcome to the Mt. Elgon Knowledge Base!</h2>
+                <p>Please select a module from the menu above to begin your training on sustainable farming practices, or click the button below to start Module 1.</p>
+                <button onclick="loadModule('soil')">Start Module 1: Soil Conservation</button>
+            </section>
+        </div>
+
+        <hr>
+        
+        <div id="chatbot-container">
+            <button id="chatbot-toggle">💬 Ask an Expert (FAQ Chatbot)</button>
+            <div id="chatbot-window" style="display: none;">
+                </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
